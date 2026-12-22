@@ -1,20 +1,20 @@
-# Project plan
+# Plan realizacije
 
-Target simulator version: ns-3.42. Initial execution environment: Ubuntu, pending access and validation.
+Ciljna verzija simulatora je ns-3.42. Početno okruženje je Ubuntu, uz predstojeću provjeru instalacije i alata.
 
-| Milestone | Deliverables | Completion criteria |
+| Faza | Rezultati rada | Kriteriji završetka |
 | --- | --- | --- |
-| M1 — Repository and module setup | Documentation, module CMake definitions, minimal example | Module builds and example runs on ns-3.42, with commands recorded |
-| M2 — Mobility and topology | Mobility input, candidate links, active-link selection, periodic updates | Deterministic scenarios verify link changes and degree limits |
-| M3 — Traffic and measurements | Traffic applications, routing integration, result export | A connected scenario delivers traffic and exported measurements agree with expected values |
-| M4 — Evaluation and release | Experiment configurations, figures, report, release | Selected experiments can be reproduced from recorded inputs and commands |
+| M1 — Priprema repozitorija i modula | Dokumentacija, CMake konfiguracija i minimalni primjer | Modul se uspješno gradi i primjer pokreće na ns-3.42, uz zabilježene naredbe |
+| M2 — Mobilnost i topologija | Ulazne putanje, moguće veze, izbor aktivnih veza i periodično ažuriranje | Deterministički scenariji potvrđuju promjene veza i ograničenje broja veza |
+| M3 — Saobraćaj i mjerenja | Aplikacije, povezivanje s rutiranjem i izvoz rezultata | Povezan scenarij isporučuje saobraćaj, a mjerenja odgovaraju očekivanim vrijednostima |
+| M4 — Evaluacija i završna verzija | Konfiguracije eksperimenata, grafikoni, izvještaj i izdanje | Odabrani eksperimenti ponovljivi su iz zabilježenih ulaza i naredbi |
 
-## Next tasks
+## Naredni zadaci
 
-- Confirm the Ubuntu toolchain and exact ns-3.42 installation.
-- Generate a module skeleton in contrib/airborne and register a minimal example.
-- Agree on mobility data, topology algorithm, traffic model, and experiment scope.
-- Turn implementation tasks into GitHub issues with owners and completion criteria.
-- Add automated build verification once local build commands have been validated.
+- Provjeriti alate na Ubuntuu i instalaciju ns-3.42.
+- Kreirati osnovne fajlove modula u `contrib/airborne` i registrovati minimalni primjer.
+- Dogovoriti podatke o kretanju, algoritam topologije, saobraćaj i obim eksperimenata.
+- Otvoriti GitHub zadatke s odgovornim osobama i kriterijima završetka.
+- Dodati automatizovanu provjeru izgradnje nakon potvrde lokalnih naredbi.
 
-No milestone is complete merely because its documents exist.
+Završetak faze potvrđuje se ispunjavanjem njenih kriterija i zapisom o izvršenim provjerama.

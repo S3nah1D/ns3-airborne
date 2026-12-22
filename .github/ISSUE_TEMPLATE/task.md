@@ -1,21 +1,21 @@
 ---
-name: Project task
-about: Plan an implementation, documentation, or testing task
+name: Projektni zadatak
+about: Planiranje implementacije, dokumentacije ili testiranja
 title: ""
 ---
 
-## Goal
+## Cilj
 
-Describe the behavior or deliverable and why it is needed.
+Opisati očekivano ponašanje ili rezultat rada i njegovu svrhu.
 
-## Completion criteria
+## Kriteriji završetka
 
-- [ ] Specify an observable result.
+- [ ] Navesti provjerljiv rezultat.
 
-## Dependencies
+## Zavisnosti
 
-List related issues or decisions, if applicable.
+Navesti povezane zadatke ili potrebne odluke, ako postoje.
 
-## Verification
+## Provjera
 
-Describe the example, test, or document review that will demonstrate completion.
+Opisati primjer, test ili pregled dokumenta kojim se potvrđuje završetak.

@@ -1,15 +1,15 @@
-## Change
+## Izmjena
 
-Describe the problem addressed and resulting behavior.
+Opisati problem koji se rješava i rezultat izmjene.
 
-## Related issue
+## Povezani zadatak
 
-Link the relevant issue, if applicable.
+Dodati poveznicu na odgovarajući issue, ako postoji.
 
-## Verification
+## Provjera
 
-List checks actually performed, with commands and ns-3 version for code changes. Identify pending checks and the reason.
+Navesti stvarno izvršene provjere, uz naredbe i verziju ns-3 za izmjene koda. Označiti provjere koje čekaju izvršenje i razlog.
 
-## Model or documentation impact
+## Uticaj na model ili dokumentaciju
 
-Describe changes to assumptions, inputs, measurements, or usage instructions when applicable.
+Navesti promjene pretpostavki, ulaza, pokazatelja ili uputa za korištenje, ako ih ima.

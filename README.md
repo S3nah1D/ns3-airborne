@@ -1,49 +1,49 @@
 # ns3-airborne
 
-Simulation of commercial airborne networks, dynamic optical-link topology, and connectivity to ground gateways.
+Simulacija mreža komercijalnih aviona, dinamičke topologije optičkih veza i povezanosti sa zemaljskim pristupnim stanicama.
 
-Developed for Simulacija procesa u telekomunikacijskim mrežama (SPTM), Faculty of Electrical Engineering, University of Sarajevo.
+Projekat iz predmeta Simulacija procesa u telekomunikacijskim mrežama (SPTM), Elektrotehnički fakultet Univerziteta u Sarajevu.
 
-## Status
+## Trenutno stanje
 
-Repository preparation and model design. The target simulator version is **ns-3.42**. Build compatibility and simulation results are pending verification on Ubuntu.
+U toku su priprema repozitorija i projektovanje modela. Ciljna verzija simulatora je **ns-3.42**. Izgradnja modula i rezultati simulacije čekaju provjeru na Ubuntuu.
 
-## Planned scope
+## Planirane funkcionalnosti
 
-- Aircraft mobility and stationary ground gateways.
-- Candidate links determined from positions and configured air-to-air and air-to-ground ranges.
-- Selection and periodic updating of active links with a configurable aircraft degree limit.
-- Traffic generation, reception, and measurement of connectivity and delivery performance.
+- Kretanje aviona i stacionarne zemaljske pristupne stanice.
+- Određivanje mogućih veza na osnovu položaja i zadatih dometa zrak–zrak i zrak–zemlja.
+- Izbor i periodično ažuriranje aktivnih veza uz podesivo ograničenje broja veza po avionu.
+- Generisanje i prijem saobraćaja te mjerenje povezanosti i uspješnosti isporuke podataka.
 
-Algorithm selection, traffic configuration, datasets, and parameter values remain project decisions. See [model assumptions](docs/model-assumptions.md).
+Tim treba potvrditi algoritam, konfiguraciju saobraćaja, ulazne podatke i vrijednosti parametara. Otvorene odluke navedene su u [pretpostavkama modela](docs/model-assumptions.md).
 
-## Repository guide
+## Sadržaj repozitorija
 
-| Location | Purpose |
+| Dokument | Namjena |
 | --- | --- |
-| [Project plan](docs/project-plan.md) | Milestones and completion criteria |
-| [Architecture](docs/architecture.md) | Planned components and module layout |
-| [Model assumptions](docs/model-assumptions.md) | Scope, limitations, and open decisions |
-| [Testing](docs/testing.md) | Planned verification scenarios |
-| [Contributing](CONTRIBUTING.md) | Team workflow and review guidance |
-| [Data](data/README.md) | Dataset provenance and reproducibility |
+| [Plan realizacije](docs/project-plan.md) | Faze projekta i kriteriji završetka |
+| [Arhitektura](docs/architecture.md) | Planirane komponente i struktura modula |
+| [Pretpostavke modela](docs/model-assumptions.md) | Obim, ograničenja i otvorene odluke |
+| [Plan testiranja](docs/testing.md) | Planirani scenariji provjere |
+| [Upute za saradnju](CONTRIBUTING.md) | Organizacija timskog rada i pregled izmjena |
+| [Ulazni podaci](data/README.md) | Porijeklo i priprema podataka |
 
-Implementation will use the repository root as the module root under `contrib/airborne`. The planned source directories are `model/`, `helper/`, `examples/`, and `test/`.
+Korijen repozitorija bit će korijen dodatnog modula u direktoriju `contrib/airborne`. Planirani direktoriji izvornog koda su `model/`, `helper/`, `examples/` i `test/`.
 
-## Local checkout
+## Lokalno preuzimanje
 
-From the root of an existing ns-3.42 source tree:
+Iz korijenskog direktorija postojećeg ns-3.42 okruženja pokrenuti:
 
 ```bash
 git clone https://github.com/S3nah1D/ns3-airborne.git contrib/airborne
 ```
 
-Build and run instructions will be added alongside the first verified module example.
+Upute za izgradnju i pokretanje bit će dodane uz prvi provjereni primjer modula.
 
-## Reproducibility
+## Ponovljivost eksperimenata
 
-Record the ns-3 version, module commit, input dataset, parameters, random seed and run number when applicable, and exact command for each reported experiment. Keep generated outputs in a dedicated `results/` directory.
+Za svaki prikazani eksperiment zabilježiti verziju ns-3, commit modula, ulazne podatke, parametre i tačnu naredbu pokretanja. Za slučajne procese zabilježiti sjeme generatora i broj realizacije. Generisane rezultate čuvati u direktoriju `results/`.
 
-## License
+## Licenca
 
-A project license has not yet been selected.
+Licenca projekta još nije odabrana.

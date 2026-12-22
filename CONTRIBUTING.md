@@ -1,13 +1,13 @@
-# Contributing
+# Upute za saradnju
 
-Use an issue to describe each substantial task, its purpose, and observable completion criteria. Assign an owner when agreed by the team.
+Dokumentaciju, zadatke, opise pull requestova i commit poruke vodimo na bosanskom jeziku. Nazive klasa, funkcija i drugih identifikatora u kodu pišemo na engleskom, uz konvencije ns-3.42. Zadržavamo ustaljene tehničke nazive i postojeće putanje fajlova.
 
-Create a short-lived branch from main, such as `feature/topology-controller`, `fix/link-update`, or `docs/model-assumptions`. Open a pull request explaining the change, related issue, and verification performed. Request a teammate review when available.
+Za svaki veći zadatak otvoriti issue s opisom cilja i provjerljivim kriterijima završetka. Odgovornu osobu dodijeliti prema dogovoru tima.
 
-Use descriptive English identifiers, file names, and commit messages. Course report text may be in Bosnian. Follow ns-3.42 conventions when adding C++ source and CMake definitions.
+Iz grane `main` napraviti kratkotrajnu radnu granu, npr. `feature/topology-controller`, `fix/link-update` ili `docs/model-assumptions`. Otvoriti pull request s opisom izmjene, povezanim zadatkom i izvršenim provjerama. Zatražiti pregled kolege kada je dostupan.
 
-Keep changes focused. Update relevant documentation when behavior or assumptions change. Distinguish implemented behavior, proposals, and results verified by an experiment.
+Izmjene držati usmjerenim na zadatak. Ažurirati dokumentaciju kada se promijene ponašanje ili pretpostavke modela. Jasno označiti šta je planirano, implementirano i potvrđeno eksperimentom.
 
-For code changes, report the simulator version and build, example, or test commands actually executed. Mark unavailable checks as pending. Documentation-only changes need a content and link review.
+Kod izmjena koda navesti verziju simulatora i stvarno izvršene naredbe za izgradnju, pokretanje primjera ili testiranje. Provjere koje čekaju izvršenje označiti kao takve. Za dokumentaciju pregledati sadržaj i poveznice.
 
-Store raw experiment outputs under `results/`. Commit selected report figures or tables with a reproducible command and parameter record. Document the origin and usage terms of third-party code and datasets.
+Sirove rezultate eksperimenata čuvati u `results/`. Odabrane završne grafikone i tabele uključiti uz naredbu i parametre kojima se mogu ponoviti. Za tuđi kod i podatke navesti porijeklo i uslove korištenja.

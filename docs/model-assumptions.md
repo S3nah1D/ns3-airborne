@@ -1,30 +1,30 @@
-# Model assumptions and open decisions
+# Pretpostavke modela i otvorene odluke
 
-## Working scope
+## Predviđeni obim
 
-Commercial aircraft are mobile nodes. Ground gateways are stationary nodes providing access to terrestrial infrastructure. The initial abstraction considers directed optical terminals and candidate links based on distance, with separate configurable air-to-air and air-to-ground ranges.
+Komercijalni avioni predstavljaju pokretne čvorove. Zemaljske pristupne stanice su stacionarni čvorovi koji omogućavaju pristup zemaljskoj infrastrukturi. Početni model razmatra usmjerene optičke terminale i moguće veze određene udaljenošću, uz zasebne podesive domete zrak–zrak i zrak–zemlja.
 
-Distance eligibility and active-link selection are separate operations. Aircraft degree limits apply to the active topology. The representation of bidirectional links and terminal use must be specified before implementation.
+Određivanje mogućih veza prema udaljenosti prethodi izboru aktivnih veza. Ograničenje broja veza po avionu primjenjuje se na aktivnu topologiju. Prije implementacije dogovoriti predstavljanje dvosmjernih veza i zauzeća terminala.
 
-## Decisions to confirm
+## Odluke koje treba potvrditi
 
-| Topic | Decision needed |
+| Tema | Potrebna odluka |
 | --- | --- |
-| Mobility | Flight dataset, deterministic waypoints, or synthetic trajectories |
-| Coordinates | Common Cartesian system, units, conversion, and treatment of Earth geometry |
-| Node activity | Entry, exit, missing records, altitude filtering, and end of a trajectory |
-| Links | Ranges, aircraft terminal limit, gateway constraints, link capacity and delay |
-| Topology | Algorithm, update interval, tie-breaking, and behavior during disconnection |
-| Routing | Protocol and response to link activation and removal |
-| Traffic | UDP flows, file-transfer experiments, or both as separate scenarios |
-| Measurements | Metric definitions, denominators, measurement windows, and failed transfers |
+| Mobilnost | Podaci o letovima, unaprijed zadate tačke putanje ili sintetičke putanje |
+| Koordinate | Zajednički kartezijanski sistem, jedinice, konverzija i predstavljanje geometrije Zemlje |
+| Aktivnost čvorova | Ulazak, izlazak, nedostajući zapisi, filtriranje prema visini i kraj putanje |
+| Veze | Dometi, broj terminala po avionu, ograničenja stanica, kapacitet i kašnjenje |
+| Topologija | Algoritam, interval ažuriranja, izbor pri jednakim prioritetima i ponašanje pri prekidu povezanosti |
+| Rutiranje | Protokol i reakcija na uspostavljanje i uklanjanje veze |
+| Saobraćaj | UDP tokovi, prenos datoteka ili zasebni scenariji za oba slučaja |
+| Mjerenja | Definicije pokazatelja, nazivnici omjera, intervali mjerenja i neuspješni prenosi |
 
-Values from literature are candidate experiment settings until explicitly adopted and cited.
+Vrijednosti iz literature predstavljaju prijedloge za postavke eksperimenata do njihovog usvajanja i navođenja izvora.
 
-## Limits of a distance-based optical abstraction
+## Ograničenja optičkog modela zasnovanog na dometu
 
-A distance threshold alone does not explicitly represent terminal acquisition, pointing delay, atmospheric attenuation, or airframe blockage. State which effects each experiment includes.
+Prag udaljenosti pojednostavljuje dostupnost optičke veze. Poravnanje terminala, vrijeme usmjeravanja, atmosfersko slabljenje i zaklanjanje trupom aviona zahtijevaju dodatno modeliranje. Za svaki eksperiment navesti obuhvaćene efekte.
 
-Periodic topology updates can miss contacts shorter than the update interval. Assess this with a controlled contact scenario.
+Periodično ažuriranje topologije može propustiti kontakte kraće od intervala ažuriranja. Taj uticaj provjeriti scenarijem s unaprijed poznatim vremenom kontakta.
 
-Graph reachability, installed routes, and successful packet delivery are distinct measurements. A geographically eligible link may remain inactive because of terminal constraints.
+Dosegljivost u grafu, postavljene rute i uspješna isporuka paketa zasebni su pokazatelji. Veza koja zadovoljava uslov udaljenosti može ostati neaktivna zbog ograničenog broja terminala.

@@ -1,7 +1,7 @@
-# Simulation inputs
+# Ulazni podaci simulacije
 
-Keep small, reusable input examples here. Document each dataset's source, usage terms, geographic area, time coverage, units, coordinate system, and preprocessing steps.
+Ovdje čuvati male primjere ulaznih podataka za ponovnu upotrebu. Za svaki skup podataka navesti izvor, uslove korištenja, geografsko područje, vremenski obuhvat, jedinice, koordinatni sistem i postupak pripreme.
 
-The project trajectory schema has not yet been selected. Define it before committing input parsers and examples.
+Format zapisa putanja treba dogovoriti prije dodavanja učitavanja podataka i primjera.
 
-For large datasets, record the source and retrieval/preparation procedure. Store generated simulation outputs under results/.
+Za velike skupove podataka zabilježiti izvor i postupak preuzimanja i pripreme. Generisane rezultate simulacije čuvati u `results/`.

@@ -1,27 +1,27 @@
-# Planned architecture
+# Planirana arhitektura
 
-The repository root will serve as the ns-3.42 contribution module root under `contrib/airborne`.
+Korijen repozitorija bit će korijen dodatnog modula za ns-3.42 u direktoriju `contrib/airborne`.
 
-| Component | Responsibility |
+| Komponenta | Odgovornost |
 | --- | --- |
-| Mobility input | Provide positions and simulation timestamps using an existing ns-3 mobility model where suitable |
-| Candidate-link calculation | Determine eligible aircraft and gateway pairs from the configured rules |
-| Topology control | Select active links within degree constraints and update them over time |
-| Network integration | Translate active links into usable network connectivity and update routing as needed |
-| Traffic and measurements | Generate and receive traffic and export the agreed metrics |
+| Ulazni podaci o kretanju | Zadavanje položaja i pripadajućih vremena korištenjem postojećeg ns-3 modela mobilnosti kada odgovara scenariju |
+| Određivanje mogućih veza | Provjera parova aviona i pristupnih stanica prema zadatim pravilima |
+| Kontrola topologije | Izbor i ažuriranje aktivnih veza uz ograničenje broja veza |
+| Povezivanje s mrežnim modelom | Realizacija aktivnih veza za prenos paketa i ažuriranje rutiranja prema potrebi |
+| Saobraćaj i mjerenja | Generisanje i prijem saobraćaja te izvoz dogovorenih pokazatelja |
 
-Reusing existing mobility models does not require a new mobility implementation.
+Postojeće modele mobilnosti koristiti gdje zadovoljavaju potrebe scenarija.
 
-## Planned source layout
+## Planirana struktura izvornog koda
 
-| Path | Contents |
+| Putanja | Sadržaj |
 | --- | --- |
-| model/ | Module behavior and any project-specific applications |
-| helper/ | Installation and configuration helpers when needed |
-| examples/ | Executable scenarios and examples/CMakeLists.txt |
-| test/ | Focused ns-3 test suites |
-| CMakeLists.txt | Library sources, direct dependencies, headers, tests, and examples |
+| model/ | Logika modula i namjenske aplikacije |
+| helper/ | Pomoćne klase za postavljanje i konfiguraciju |
+| examples/ | Izvršivi scenariji i examples/CMakeLists.txt |
+| test/ | Testovi modula |
+| CMakeLists.txt | Izvorni fajlovi biblioteke, direktne zavisnosti, zaglavlja, testovi i primjeri |
 
-The link/channel abstraction and its interaction with routing remain to be designed. Position changes alone do not establish network links. Updating a topology graph must be connected to the data plane before packet delivery can be evaluated.
+Predstoji izbor načina predstavljanja veze i kanala te njihovog povezivanja s rutiranjem. Ažuriranje grafa topologije potrebno je povezati s mrežnim uređajima i prenosom paketa kako bi se mogla ispitati stvarna isporuka saobraćaja.
 
-Official reference: [Adding a New Module to ns-3](https://www.nsnam.org/docs/release/3.42/manual/html/new-modules.html).
+Službene upute: [Dodavanje novog modula u ns-3](https://www.nsnam.org/docs/release/3.42/manual/html/new-modules.html).

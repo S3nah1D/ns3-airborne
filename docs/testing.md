@@ -1,20 +1,20 @@
-# Verification plan
+# Plan testiranja
 
-Target simulator version: ns-3.42. Execution status: pending Ubuntu access.
+Ciljna verzija simulatora je ns-3.42. Izvršavanje testova čeka pristup Ubuntuu.
 
-| Scenario | Verification |
+| Scenarij | Predmet provjere |
 | --- | --- |
-| Two fixed nodes | Candidate link eligibility follows the chosen distance boundary rule |
-| Separate A2A and A2G ranges | Each node pair uses the appropriate configured range |
-| Constant-velocity contact | Nodes enter and leave range at predictable times, with observed updates explained by the update interval |
-| Degree constraint | Active aircraft degree never exceeds the configured terminal limit |
-| Node entry and exit | Inactive nodes do not retain active links or enter metric denominators |
-| Disconnected components | Reachability and largest-component metrics match a small hand-checked graph |
-| Packet delivery | A connected active topology and valid routes deliver traffic |
-| Link removal | Traffic and routing behavior follow the documented disconnection policy |
+| Dva nepokretna čvora | Moguća veza određuje se prema dogovorenom pravilu na granici dometa |
+| Zasebni dometi zrak–zrak i zrak–zemlja | Svaki par čvorova koristi odgovarajući domet |
+| Kontakt pri konstantnoj brzini | Čvorovi ulaze u domet i izlaze iz njega u predvidljivim trenucima, uz uticaj intervala ažuriranja |
+| Ograničenje broja veza | Broj aktivnih veza po avionu ostaje unutar zadatog ograničenja |
+| Ulazak i izlazak čvorova | Neaktivni čvorovi uklanjaju se iz aktivnih veza i nazivnika pokazatelja |
+| Odvojene komponente mreže | Dosegljivost i pokazatelji najveće komponente odgovaraju ručno provjerenom malom grafu |
+| Isporuka paketa | Povezana aktivna topologija i važeće rute omogućavaju isporuku saobraćaja |
+| Uklanjanje veze | Ponašanje saobraćaja i rutiranja odgovara dokumentovanom postupanju pri prekidu |
 
-For each executed scenario, record the module commit, ns-3 version, inputs, parameters, command, expected result, actual result, and pass/fail outcome. For stochastic scenarios also record seed and run number.
+Za svaku izvršenu provjeru zabilježiti commit modula, verziju ns-3, ulaze, parametre, naredbu, očekivani i dobijeni rezultat te ishod provjere. Za stohastičke scenarije zabilježiti i sjeme generatora i broj realizacije.
 
-Unit tests cover calculation and selection rules. Integration scenarios cover mobility, active links, routing, and traffic together.
+Jedinični testovi obuhvataju proračun i izbor veza. Integracijski scenariji provjeravaju zajednički rad mobilnosti, aktivnih veza, rutiranja i saobraćaja.
 
-Comparison with published numerical results requires matching scenario assumptions and metric definitions. Record differences when interpreting trends.
+Pri poređenju s objavljenim brojčanim rezultatima uskladiti pretpostavke scenarija i definicije pokazatelja. Razlike dokumentovati pri tumačenju trendova.
