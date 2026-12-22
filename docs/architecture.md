@@ -2,13 +2,20 @@
 
 Korijen repozitorija bit će korijen dodatnog modula za ns-3.42 u direktoriju `contrib/airborne`.
 
+Tabela prikazuje planiranu arhitekturu. Implementirane komponente i njihovi interfejsi bit će potvrđeni nakon prenosa i pregleda koda.
+
 | Komponenta | Odgovornost |
 | --- | --- |
-| Ulazni podaci o kretanju | Zadavanje položaja i pripadajućih vremena korištenjem postojećeg ns-3 modela mobilnosti kada odgovara scenariju |
-| Određivanje mogućih veza | Provjera parova aviona i pristupnih stanica prema zadatim pravilima |
-| Kontrola topologije | Izbor i ažuriranje aktivnih veza uz ograničenje broja veza |
-| Povezivanje s mrežnim modelom | Realizacija aktivnih veza za prenos paketa i ažuriranje rutiranja prema potrebi |
-| Saobraćaj i mjerenja | Generisanje i prijem saobraćaja te izvoz dogovorenih pokazatelja |
+| AirborneHeader | Serijalizacija i deserijalizacija projektnog zaglavlja |
+| AirborneClient / AirborneSink | Generisanje i prijem saobraćaja |
+| Pomoćne klase | Postavljanje i konfiguracija aplikacija i modula |
+| Modeli mobilnosti | Položaji i kretanje aviona te nepokretne zemaljske stanice |
+| FSO model veza | Moguće A2A/A2G veze, domet, kapacitet i propagacijsko kašnjenje |
+| Model grešaka | Odbacivanje paketa prema konfigurisanom BER-u |
+| Upravljač topologije | Izbor i ažuriranje aktivnih veza uz ograničenje broja terminala |
+| Rutiranje | OLSR i vlastiti algoritam za određivanje ruta |
+| Kros-slojeviti kontroler | Ažuriranje ruta prema trenutnom ili predviđenom stanju mreže |
+| Mjerenja | Prikupljanje statistike, CSV izvoz i priprema rezultata |
 
 Postojeće modele mobilnosti koristiti gdje zadovoljavaju potrebe scenarija.
 
