@@ -66,3 +66,32 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Local simulation outputs
+/results/
+*.pcap
+*.pcapng
+
+# Python analysis caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# LaTeX generated files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.nav
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
