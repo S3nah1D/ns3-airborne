@@ -13,13 +13,31 @@ Određivanje mogućih veza prema udaljenosti prethodi izboru aktivnih veza. Ogra
 | Mobilnost | Podaci o letovima, unaprijed zadate tačke putanje ili sintetičke putanje |
 | Koordinate | Zajednički kartezijanski sistem, jedinice, konverzija i predstavljanje geometrije Zemlje |
 | Aktivnost čvorova | Ulazak, izlazak, nedostajući zapisi, filtriranje prema visini i kraj putanje |
-| Veze | Dometi, broj terminala po avionu, ograničenja stanica, kapacitet i kašnjenje |
+| Veze | Dometi, način zauzeća terminala, ograničenja stanica, kapacitet i kašnjenje |
 | Topologija | Algoritam, interval ažuriranja, izbor pri jednakim prioritetima i ponašanje pri prekidu povezanosti |
 | Rutiranje | Protokol i reakcija na uspostavljanje i uklanjanje veze |
 | Saobraćaj | UDP tokovi, prenos datoteka ili zasebni scenariji za oba slučaja |
 | Mjerenja | Definicije pokazatelja, nazivnici omjera, intervali mjerenja i neuspješni prenosi |
 
 Vrijednosti iz literature predstavljaju prijedloge za postavke eksperimenata do njihovog usvajanja i navođenja izvora.
+
+## Modeli za evaluaciju
+
+| Model | Opis |
+| --- | --- |
+| M0 | Približna reprodukcija rada Brown i Sampigethaya |
+| M1 | Airborne model s OLSR rutiranjem |
+| M2 | Kros-slojevito rutiranje prema trenutnom stanju mreže |
+| M3 | Prediktivno kros-slojevito rutiranje |
+
+M0 služi za poređenje s referentnim eksperimentom. Parametre koji nedostaju u radu i usvojene vrijednosti potrebno je dokumentovati.
+
+M1–M3 koriste iste ulazne uslove, uz promjenu načina rutiranja. Pri poređenju uzeti u obzir da centralizovani kontroler raspolaže globalnim informacijama o mreži.
+Poređenje M2 i M3 omogućava procjenu doprinosa predikcije.
+
+## Ograničenje broja veza
+
+Osnovni scenarij predviđa najviše tri istovremeno aktivne veze po avionu. Uslov dometa određuje moguće veze, a upravljač topologije bira aktivne veze.
 
 ## Ograničenja optičkog modela zasnovanog na dometu
 
