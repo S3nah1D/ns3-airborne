@@ -21,10 +21,16 @@ Razvoj vlastitih aplikacija je započet.
 
 ## Planirane funkcionalnosti
 
-- Kretanje aviona i stacionarne zemaljske pristupne stanice.
-- Određivanje mogućih veza na osnovu položaja i zadatih dometa zrak–zrak i zrak–zemlja.
-- Izbor i periodično ažuriranje aktivnih veza uz podesivo ograničenje broja veza po avionu.
-- Generisanje i prijem saobraćaja te mjerenje povezanosti i uspješnosti isporuke podataka.
+- Trodimenzionalna mobilnost aviona i nepokretne zemaljske stanice.
+- Modeli ConstantVelocity i Gauss-Markov.
+- FSO veze zrak–zrak i zrak–zemlja zasnovane na dometu.
+- Model grešaka kanala s podesivim BER-om.
+- Dinamička topologija s najviše tri aktivne veze po avionu.
+- Vlastite aplikacije AirborneClient i AirborneSink.
+- OLSR, kros-slojevito i prediktivno rutiranje.
+- Mjerenje PDR-a, PLR-a, throughput-a, goodput-a, kašnjenja i jittera.
+- Vizualizacija i automatizovano izvršavanje eksperimenata.
+- Referentni scenarij i poređenje rezultata s literaturom.
 
 Tim treba potvrditi algoritam, konfiguraciju saobraćaja, ulazne podatke i vrijednosti parametara. Otvorene odluke navedene su u [pretpostavkama modela](docs/model-assumptions.md).
 
