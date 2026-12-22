@@ -1,6 +1,7 @@
 # Upute za saradnju
 
-Dokumentaciju, zadatke, opise pull requestova i commit poruke vodimo na bosanskom jeziku. Nazive klasa, funkcija i drugih identifikatora u kodu pišemo na engleskom, uz konvencije ns-3.42. Zadržavamo ustaljene tehničke nazive i postojeće putanje fajlova.
+Dokumentaciju, zadatke i opise pull requestova vodimo na bosanskom. Commit poruke pišemo kratko, na engleskom, uz oznake `feat:`, `fix:`, `docs:`, `test:`, `build:`, `refactor:` ili `chore:`.
+Nazive klasa, funkcija i drugih identifikatora pišemo na engleskom, prema konvencijama ns-3.42.
 
 Za svaki veći zadatak otvoriti issue s opisom cilja i provjerljivim kriterijima završetka. Odgovornu osobu dodijeliti prema dogovoru tima.
 
