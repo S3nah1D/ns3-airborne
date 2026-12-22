@@ -5,8 +5,6 @@ planu praktičnog dijela.
 
 ## Trenutno stanje
 
-Projekat se realizuje u simulatoru ns-3.42.
-
 | Cjelina | Status |
 | --- | --- |
 | Teorijski model i arhitektura | Završeno |
@@ -18,8 +16,6 @@ Projekat se realizuje u simulatoru ns-3.42.
 | Mjerenja, eksperimenti i validacija | Planirano |
 
 ## Raspodjela odgovornosti
-
-Oznake Kolega 1 i Kolega 2 zamijeniti imenima nakon dogovora tima.
 
 | Član | Oblast | Zadaci | SP |
 | --- | --- | --- | --- |
