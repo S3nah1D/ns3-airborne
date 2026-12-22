@@ -6,7 +6,18 @@ Projekat iz predmeta Simulacija procesa u telekomunikacijskim mrežama (SPTM), E
 
 ## Trenutno stanje
 
-U toku su priprema repozitorija i projektovanje modela. Ciljna verzija simulatora je **ns-3.42**. Izgradnja modula i rezultati simulacije čekaju provjeru na Ubuntuu.
+Ciljna verzija simulatora je **ns-3.42**.
+
+Repozitorij sadrži dokumentaciju i organizaciju zadataka. Modul, osnovna topologija i AirborneHeader implementirani su lokalno i čekaju prenos i provjeru. 
+Razvoj vlastitih aplikacija je započet.
+
+## Tim
+
+| Član | Odgovornosti |
+| --- | --- |
+| Omar Bašić | Aplikacije, rutiranje, kros-slojeviti kontroler i integracija |
+| Azel Kuldija | Mobilnost, FSO veze, model grešaka i dinamička topologija |
+| Senahid Behmen | Organizacija repozitorija, referentni model, mjerenja i evaluacija |
 
 ## Planirane funkcionalnosti
 
